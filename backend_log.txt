@@ -10,3 +10,30 @@ INFO:     127.0.0.1:8694 - "OPTIONS /todos HTTP/1.1" 200 OK
 INFO:     127.0.0.1:8694 - "POST /todos HTTP/1.1" 200 OK
 INFO:     127.0.0.1:8697 - "OPTIONS /todos/1 HTTP/1.1" 200 OK
 INFO:     127.0.0.1:8697 - "PUT /todos/1 HTTP/1.1" 200 OK
+WARNING:  WatchFiles detected changes in 'backend\app.py'. Reloading...
+ INFO:     127.0.0.1:21220 - "GET /todos HTTP/1.1" 200 OK
+INFO:     127.0.0.1:16357 - "GET /todos HTTP/1.1" 200 OK
+INFO:     127.0.0.1:16357 - "GET /todos HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [7536]
+INFO:     Started server process [4968]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:5879 - "GET /todos HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5879 - "GET /todos HTTP/1.1" 200 OK
+INFO:     127.0.0.1:20890 - "OPTIONS /todos HTTP/1.1" 200 OK
+INFO:     127.0.0.1:20890 - "POST /todos HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32458 - "POST /todos HTTP/1.1" 200 OK
+INFO:     127.0.0.1:28080 - "POST /todos HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1841 - "OPTIONS /todos/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1841 - "PUT /todos/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54054 - "GET /todos HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54054 - "GET /todos HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54057 - "POST /todos HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54058 - "OPTIONS /todos/4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54058 - "PUT /todos/4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54059 - "PUT /todos/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54060 - "OPTIONS /todos/3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54060 - "PUT /todos/3 HTTP/1.1" 200 OK
