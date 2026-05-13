@@ -1,0 +1,12 @@
+INFO:     Will watch for changes in these directories: ['D:\\Bhoomi4_repo\\fastapi_get_started']
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [16620] using WatchFiles
+INFO:     Started server process [7536]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:61645 - "GET /todos HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61645 - "GET /todos HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8694 - "OPTIONS /todos HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8694 - "POST /todos HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8697 - "OPTIONS /todos/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8697 - "PUT /todos/1 HTTP/1.1" 200 OK
